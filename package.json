@@ -1,0 +1,38 @@
+{
+  "name": "learning_management_backend",
+  "version": "1.0.0",
+  "description": "Learning Managament System",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "server.ts",
+  "scripts": {
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "typecheck": "tsc --noEmit",
+    "migrate:create": "node src/scripts/migrate.mjs create --migration-file-language sql",
+    "migrate:up": "node src/scripts/migrate.mjs up",
+    "migrate:down": "node src/scripts/migrate.mjs down",
+    "migrate:status": "node src/scripts/migrate.mjs status",
+    "db:admin-setup": "tsx src/scripts/seed-admin.mjs"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "crypto": "^1.0.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "ioredis": "^6.1.1",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
